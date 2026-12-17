@@ -30,7 +30,7 @@
     "@types/mute-stream": "^0.0.4",
     "@typescript-eslint/parser": "^8.0.1",
     "eslint-import-resolver-typescript": "^4.3.2",
-    "tshy": "^4.1.1",
+    "tshy": "^5.0.0",
     "typescript": "^6.0.3"
   },
   "engines": {
